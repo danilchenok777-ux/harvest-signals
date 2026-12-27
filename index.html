@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Сигналы жатвы</title><link rel="icon" href="./assets/icon.svg">
+<link rel="stylesheet" href="./css/style.css">
+</head><body>
+<canvas id="screen"></canvas>
+<section id="menu">
+<div id="brand"><img src="./assets/icon.svg" alt=""> СТАНЦИЯ &nbsp; 07</div>
+<main><h1>СИГНАЛЫ<br><strong>ЖАТВЫ</strong></h1><div id="buttons"></div></main>
+<footer><i></i> АЛЬПИЙСКИЙ ПЕРЕВАЛ <b>◆</b> 2 840 М</footer>
+</section>
+<section id="hud" hidden>
+<div id="wallet" class="panel"></div><div id="goal" class="panel"></div>
+<div id="cross"></div><div id="marker"></div><div id="task"></div>
+<div id="radar" class="panel"></div><div id="help" class="panel"><kbd>B</kbd> Строить　<kbd>Tab</kbd> Фабрика　<kbd>Esc</kbd> Пауза</div>
+<div id="hotbar" hidden></div>
+</section>
+<div id="modal" hidden><article id="card"></article></div>
+<div id="toast" hidden></div><pre id="perf" hidden></pre><input type="file" accept=".json" id="file" hidden>
+<div id="loading">Подготовка станции…</div>
+<script type="module" src="./js/main.js"></script></body></html>
